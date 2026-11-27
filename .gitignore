@@ -1,0 +1,25 @@
+# dependencies & build output
+node_modules
+dist
+dist-ssr
+
+# environment / secrets
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+
+# logs & caches
+*.log
+npm-debug.log*
+.vite
+.cache
+
+# editor / OS
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.swp
